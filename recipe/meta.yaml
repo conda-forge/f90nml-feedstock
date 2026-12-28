@@ -1,5 +1,5 @@
 {% set name = "f90nml" %}
-{% set version = "1.5" %}
+{% set version = "1.6" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/f90nml-{{ version }}.tar.gz
-  sha256: d5585f0051234c742f7515c4b1f8484f8f628a71c4e31f2602357089dcc05fc1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/f90nml-{{ version }}.tar.gz
+  sha256: ba22d2d425113b1c29c50d8b61d1e283feade67edba39d69cdbe3bed24dc2140
 
 build:
   number: 0
